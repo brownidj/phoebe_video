@@ -1,0 +1,7 @@
+yt-dlp
+opencv-python
+google-cloud-vision
+Pillow
+PyYAML
+pycantonese
+certifi
